@@ -1,0 +1,20 @@
+{
+  "server": {
+    "host": "pixelyogass.aternos.me",
+    "port": 20052,
+    "version": "1.21.5",
+    "offlineMode": true
+  },
+  "bot": {
+    "username": "Stevenanjay",
+    "auth": "offline",
+    "autoReconnect": true,
+    "reconnectDelay": 5000,
+    "autoRespawn": true
+  },
+  "features": {
+    "viewer": true,
+    "viewerPort": 3000
+  },
+  "owners": ["Pixel"]
+}
